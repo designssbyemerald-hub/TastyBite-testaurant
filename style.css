@@ -1,0 +1,181 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #202020;
+    /* gray background */
+    color: #f1f1f1;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #333;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.6rem;
+    color: #ff7b00;
+    /* orange */
+}
+
+.logo span {
+    color: #3ad76d;
+    /* green */
+}
+
+.navbar a {
+    color: #f1f1f1;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #ff7b00;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)),
+        url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 150px 20px;
+}
+
+.hero h2 {
+    font-size: 2.8rem;
+    color: #3ad76d;
+}
+
+.hero p {
+    margin: 15px auto;
+    max-width: 500px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #ff7b00;
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #ff9f40;
+}
+
+/* MENU SECTION */
+.menu {
+    padding: 80px 8%;
+    background-color: #2a2a2a;
+    text-align: center;
+}
+
+.menu h2 {
+    color: #3ad76d;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.menu-item {
+    background-color: #333;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-6px);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.menu-item h3 {
+    color: #ff7b00;
+    margin-top: 10px;
+}
+
+.menu-item p {
+    color: #dcdcdc;
+    font-size: 0.9rem;
+    padding: 5px 10px;
+}
+
+.price {
+    display: block;
+    margin-bottom: 15px;
+    color: #3ad76d;
+    font-weight: bold;
+}
+
+/* ABOUT */
+.about {
+    padding: 80px 8%;
+    text-align: center;
+    background: #222;
+}
+
+.about h2 {
+    color: #3ad76d;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #ccc;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* CONTACT */
+.contact {
+    padding: 80px 8%;
+    text-align: center;
+    background: #2f2f2f;
+}
+
+.contact h2 {
+    color: #3ad76d;
+    margin-bottom: 10px;
+}
+
+.contact a {
+    color: #ff7b00;
+    text-decoration: none;
+}
+
+/* FOOTER */
+.footer {
+    background: #1a1a1a;
+    text-align: center;
+    padding: 25px;
+    color: #999;
+    font-size: 0.9rem;
+}
